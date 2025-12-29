@@ -1,0 +1,25 @@
+
+# エラータイプ別のメッセージマッピング
+error_type_messages:
+  API_ERROR: "APIエラーが発生しました"
+  QUOTA_EXCEEDED: "API利用上限に達しました"
+  TIMEOUT: "処理がタイムアウトしました"
+  INVALID_INPUT: "入力内容に問題があります"
+  PERMISSION_DENIED: "API権限エラーが発生しました"
+  PARSE_ERROR: "応答の解析に失敗しました"
+  INVALID_RESPONSE: "有効なデータを取得できませんでした"
+  UNKNOWN_ERROR: "予期しないエラーが発生しました"
+  UNKNOWN_MENU: "不明なメニュー"
+  HAPPEND_ERROR: "エラーが発生しました"
+
+# エラーアクションメッセージ
+error_actions:
+  API_ERROR: "管理者にお問い合わせください"
+  QUOTA_EXCEEDED: "しばらく時間をおいてから再度お試しください"
+  TIMEOUT: "再度お試しいただくか、メニュー名を短くしてください"
+  INVALID_INPUT: "メニュー名を確認して再度入力してください"
+  PERMISSION_DENIED: "管理者にお問い合わせください"
+  PARSE_ERROR: "再度お試しください"
+  INVALID_RESPONSE: "再度お試しください"
+  UNKNOWN_ERROR: "再度お試しいただくか、管理者にお問い合わせください"
+
