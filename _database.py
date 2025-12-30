@@ -13,6 +13,10 @@ def firebase_init(settings):
     ft = FirebaseUserData(db, settings["USER_DATABASE"], settings["RESTAURANT_DATABASE"])
     return ft
 
+
+
+
+
 def check_modal_open(firebase_user_data):
     login_notification = LoginNotification()
     if login_notification.getModalOpenState(): # モーダルが開いている場合

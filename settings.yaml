@@ -1,7 +1,0 @@
-
-RELEASE_MODE: false
-
-FIREBASE_CRED: ./key/menuscan-app-firebase-adminsdk-c1v3t-c0ba81eda4.json
-USER_DATABASE: users
-RESTAURANT_DATABASE: restaurants
-ORGANIZATION_DATABASE: organizations
